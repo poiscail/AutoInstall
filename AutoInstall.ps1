@@ -160,7 +160,7 @@ $script:CurrentProfile = 'Principal'
 
 # --- Fenêtre principale ---
 $form = New-Object Windows.Forms.Form
-$form.Text = 'AutoInstall - réinstalle tes logiciels en un clic'
+$form.Text = 'Phénix - réinstalle tes logiciels en un clic'
 $icoPath = Join-Path $ScriptDir 'AutoInstall.ico'
 if (Test-Path $icoPath) { try { $form.Icon = New-Object Drawing.Icon($icoPath) } catch { } }
 $form.Size = New-Object Drawing.Size(1020, 780)

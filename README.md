@@ -1,4 +1,6 @@
-# AutoInstall
+<img src="logo.png" alt="" width="96">
+
+# Phénix
 
 Réinstalle tous mes logiciels en un clic après une réinstallation de Windows, toujours en dernière version (via winget).
 
